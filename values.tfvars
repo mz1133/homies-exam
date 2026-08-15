@@ -1,0 +1,10 @@
+azurerm_resource_group_name = "HomiesApp"
+azurerm_resource_group_location = "France Central"
+service_plan_os_type = "Linux"
+service_plan_sku_name = "F1"
+dotnet_version = "6.0"
+azurerm_mssql_server_administrator_login = "4dm1n157r470"
+azurerm_mssql_server_administrator_login_password = "4-v3ry-53cr37-p455w0rd"
+azurerm_app_service_source_control_branch = "https://github.com/mz1133/homies-exam.git"
+azurerm_app_service_source_control_url = "main"
+
